@@ -49,10 +49,6 @@ Windows 聚焦的锁屏图由 `ContentDeliveryManager`（CDM）下载到：
 - **中度**：重置 CDM（推荐，前两次修复都用这档）；
 - **强力**：重置 + 清缓存，最彻底但需要重启。
 
-## 日志
-
-`D:\DeepSeekHarness\锁屏修复工具.log`（脚本会自动创建目录）。
-
 ## 注意事项
 
 - 需要**管理员权限**（UAC），因为 `Reset-AppxPackage` 和写注册表需要；
